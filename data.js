@@ -2,6 +2,26 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 743,
+   "brand": "No Name",
+   "name": "Шарф белый",
+   "type": "аксессуары",
+   "price": 900,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "При покупке любой шмотки — 750₴.",
+   "photos": [
+    "img/743-0.jpg",
+    "img/743-1.jpg",
+    "img/743-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/743",
+   "date": "2026-11-29",
+   "name_en": "White Scarf",
+   "desc_en": "With any clothing purchase — 750₴ (€16)."
+  },
+  {
    "id": 668,
    "brand": "No Name",
    "name": "Alaska Puffer",
