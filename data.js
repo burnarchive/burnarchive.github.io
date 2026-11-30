@@ -2,6 +2,24 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 716,
+   "brand": "No Name",
+   "name": "Music Belt Number (N)ine Type White",
+   "type": "аксессуары",
+   "price": 800,
+   "size": "105cm",
+   "cond": "New",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/716-0.jpg",
+    "img/716-1.jpg",
+    "img/716-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/716",
+   "date": "2026-11-30"
+  },
+  {
    "id": 743,
    "brand": "No Name",
    "name": "Шарф белый",
