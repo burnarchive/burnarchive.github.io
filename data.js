@@ -2,6 +2,103 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 803,
+   "brand": "Number (N)ine",
+   "name": "Number (N)ine Basic Sweatshirt",
+   "type": "свитшот",
+   "price": 2200,
+   "size": "M-L",
+   "cond": "10",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/803-0.jpg",
+    "img/803-1.jpg",
+    "img/803-2.jpg",
+    "img/803-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/803",
+   "date": "2026-12-06"
+  },
+  {
+   "id": 799,
+   "brand": "Tornado Mart",
+   "name": "Tornado Mart Jeans Dior Type",
+   "type": "джинсы",
+   "price": 5000,
+   "size": "L",
+   "cond": "10",
+   "status": "in",
+   "desc": "На вешалке выглядят скромно, но на 180/70 кг+ сидят очень круто. Бляшка сзади светится. Dior type — все будут гадать: Dior, Mart или Dolce & Gabbana.",
+   "photos": [
+    "img/799-0.jpg",
+    "img/799-1.jpg",
+    "img/799-2.jpg",
+    "img/799-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/799",
+   "date": "2026-12-06",
+   "desc_en": "They look modest on the hanger, but on 180 cm / 70 kg+ they fit amazing. The back patch glows. Dior type — people will guess: Dior, Mart or Dolce & Gabbana."
+  },
+  {
+   "id": 795,
+   "brand": "Tornado Mart",
+   "name": "Tornado Mart Puffer",
+   "type": "куртка",
+   "price": 6500,
+   "size": "L (fact M)",
+   "cond": "10",
+   "status": "in",
+   "desc": "Подкладку из натурального меха можно снять — она на пуговицах. Сидит отлично.",
+   "photos": [
+    "img/795-0.jpg",
+    "img/795-1.jpg",
+    "img/795-2.jpg",
+    "img/795-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/795",
+   "date": "2026-12-06",
+   "desc_en": "The natural fur lining is removable — it buttons on. Fits great."
+  },
+  {
+   "id": 792,
+   "brand": "Hysteric Glamour",
+   "name": "Hysteric Glamour Chain Tags #2",
+   "type": "аксессуары",
+   "price": 2000,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/792-0.jpg",
+    "img/792-1.jpg",
+    "img/792-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/792",
+   "date": "2026-12-06"
+  },
+  {
+   "id": 788,
+   "brand": "Hysteric Glamour",
+   "name": "Hysteric Glamour Chain Tags",
+   "type": "аксессуары",
+   "price": 950,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "Цена 950₴ за одну подвеску, в наличии несколько.",
+   "photos": [
+    "img/788-0.jpg",
+    "img/788-1.jpg",
+    "img/788-2.jpg",
+    "img/788-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/788",
+   "date": "2026-12-06",
+   "desc_en": "Price 950₴ per pendant, several in stock."
+  },
+  {
    "id": 716,
    "brand": "No Name",
    "name": "Music Belt Number (N)ine Type White",
