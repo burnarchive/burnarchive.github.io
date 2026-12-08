@@ -556,7 +556,7 @@ window.SHOP_DATA = {
    "brand": "Semantic Design",
    "name": "Semantic Design Coat",
    "type": "куртка",
-   "price": 4500,
+   "price": 2500,
    "size": "M",
    "cond": "9.5",
    "status": "in",
