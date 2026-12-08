@@ -682,7 +682,7 @@ window.SHOP_DATA = {
   {
    "id": 299,
    "brand": "Number (N)ine",
-   "name": "Number (N)ine High Zip Shoes 06FW",
+   "name": "Number (N)ine High Zip Shoes 08FW",
    "type": "обувь",
    "price": 8000,
    "size": "41 (26.5cm)",
