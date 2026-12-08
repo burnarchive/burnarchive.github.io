@@ -370,24 +370,6 @@ window.SHOP_DATA = {
    "date": "2026-12-08"
   },
   {
-   "id": 392,
-   "brand": "Number (N)ine",
-   "name": "Number (N)ine Sweatshirt",
-   "type": "свитшот",
-   "price": 2500,
-   "size": "M",
-   "cond": "9.5/10",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/392-0.jpg",
-    "img/392-1.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/392",
-   "date": "2026-10-26",
-   "eur": 50
-  },
-  {
    "id": 543,
    "brand": "Hysteric Glamour",
    "name": "Hysteric Glamour ERD type Sweatshirt",
@@ -478,24 +460,6 @@ window.SHOP_DATA = {
    "desc_en": "Measurements in DM."
   },
   {
-   "id": 390,
-   "brand": "Tornado Mart",
-   "name": "Tornado Mart Waxed Jeans",
-   "type": "джинсы",
-   "price": 5000,
-   "size": "L",
-   "cond": "9.5/10",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/390-0.jpg",
-    "img/390-1.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/390",
-   "date": "2026-10-26",
-   "eur": 100
-  },
-  {
    "id": 524,
    "brand": "Undercover",
    "name": "Undercover x GU Winter Puffer",
@@ -569,23 +533,6 @@ window.SHOP_DATA = {
    "date": "2026-11-24",
    "sid": 999999,
    "desc_en": "Measurements: length 65 cm, width 50 cm, shoulders 41 cm, sleeve 62 cm."
-  },
-  {
-   "id": 394,
-   "brand": "Tornado Mart",
-   "name": "Tornado Mart Red Puffer",
-   "type": "куртка",
-   "price": 4800,
-   "size": "L",
-   "cond": "9.5/10",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/394-0.jpg",
-    "img/394-1.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/394",
-   "date": "2026-10-26"
   },
   {
    "id": 534,
