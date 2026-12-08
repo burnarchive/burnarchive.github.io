@@ -318,20 +318,21 @@ window.SHOP_DATA = {
    "date": "2026-11-14"
   },
   {
-   "id": 465,
+   "id": 774,
    "brand": "Number (N)ine",
    "name": "Number (N)ine Gotham City Sweatshirt",
    "type": "свитшот",
    "price": 4200,
    "size": "3 (M-L fit)",
-   "cond": "Like 10",
-   "status": "transit",
+   "cond": "New",
+   "status": "in",
    "desc": "",
    "photos": [
-    "img/465-0.jpg"
+    "img/774-0.jpg",
+    "img/774-1.jpg"
    ],
-   "post": "https://t.me/burnarchive44/465",
-   "date": "2026-11-10"
+   "post": "https://t.me/burnarchive44/774",
+   "date": "2026-12-08"
   },
   {
    "id": 392,
