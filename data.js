@@ -2,6 +2,41 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 778,
+   "brand": "GOA",
+   "name": "GOA Alaska Puffer",
+   "type": "куртка",
+   "price": 4000,
+   "size": "XS-S",
+   "cond": "Good",
+   "status": "in",
+   "desc": "Замеры: длина 53 см, ширина 42 см, плечи 41 см.",
+   "photos": [
+    "img/778-0.jpg",
+    "img/778-1.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/778",
+   "date": "2026-12-08",
+   "desc_en": "Measurements: length 53 cm, width 42 cm, shoulders 41 cm."
+  },
+  {
+   "id": 776,
+   "brand": "SexPot Revenge",
+   "name": "SexPot Revenge Zip Hoodie",
+   "type": "худи",
+   "price": 7000,
+   "size": "M",
+   "cond": "Vintage",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/776-0.jpg",
+    "img/776-1.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/776",
+   "date": "2026-12-08"
+  },
+  {
    "id": 803,
    "brand": "Number (N)ine",
    "name": "Number (N)ine Basic Sweatshirt",
