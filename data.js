@@ -318,23 +318,6 @@ window.SHOP_DATA = {
    "eur": 62
   },
   {
-   "id": 579,
-   "brand": "GOA",
-   "name": "GOA Farmer Shirt",
-   "type": "рубашка",
-   "price": 1250,
-   "size": "L",
-   "cond": "9",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/579-0.jpg",
-    "img/579-1.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/579",
-   "date": "2026-11-14"
-  },
-  {
    "id": 594,
    "brand": "Number (N)ine",
    "name": "Number (N)ine Gotham City Hoodie",
@@ -553,24 +536,6 @@ window.SHOP_DATA = {
    "desc_en": "90s vibe item."
   },
   {
-   "id": 576,
-   "brand": "GOA",
-   "name": "GOA Puffer",
-   "type": "куртка",
-   "price": 6500,
-   "size": "M",
-   "cond": "Like 10",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/576-0.jpg",
-    "img/576-1.jpg",
-    "img/576-2.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/576",
-   "date": "2026-11-14"
-  },
-  {
    "id": 468,
    "brand": "GOA",
    "name": "GOA Puffer (Gore-Tex)",
@@ -640,24 +605,6 @@ window.SHOP_DATA = {
     "img/641-1.jpg"
    ],
    "post": "https://t.me/burnarchive44/641",
-   "date": "2026-11-19"
-  },
-  {
-   "id": 643,
-   "brand": "Hysteric Glamour",
-   "name": "Hysteric Glamour Nylon Jacket (Winter)",
-   "type": "куртка",
-   "price": 6500,
-   "size": "M",
-   "cond": "Good",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/643-0.jpg",
-    "img/643-1.jpg",
-    "img/643-2.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/643",
    "date": "2026-11-19"
   },
   {
@@ -775,23 +722,6 @@ window.SHOP_DATA = {
    "post": "https://t.me/burnarchive44/581",
    "date": "2026-11-14",
    "desc_en": "Price — make an offer in DM."
-  },
-  {
-   "id": 586,
-   "brand": "Yohji Yamamoto",
-   "name": "Yohji Yamamoto Shoes 2cw",
-   "type": "обувь",
-   "price": 5800,
-   "size": "28cm",
-   "cond": "—",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/586-0.jpg",
-    "img/586-1.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/586",
-   "date": "2026-11-14"
   },
   {
    "id": 337,
