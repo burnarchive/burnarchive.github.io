@@ -2,6 +2,119 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 840,
+   "brand": "GOA",
+   "name": "GOA Alaska Puffer",
+   "type": "куртка",
+   "price": 6500,
+   "size": "M",
+   "cond": "Good",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/840-0.jpg",
+    "img/840-1.jpg",
+    "img/840-2.jpg",
+    "img/840-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/840",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 836,
+   "brand": "Hysteric Glamour",
+   "name": "Hysteric Glamour Nylon Jacket",
+   "type": "куртка",
+   "price": 6000,
+   "size": "M",
+   "cond": "Perfect",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/836-0.jpg",
+    "img/836-1.jpg",
+    "img/836-2.jpg",
+    "img/836-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/836",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 832,
+   "brand": "Y-3",
+   "name": "Y-3 Red Shoes Ballhog Style",
+   "type": "обувь",
+   "price": 5800,
+   "size": "43",
+   "cond": "Good",
+   "status": "in",
+   "desc": "Состояние — смотри фото.",
+   "photos": [
+    "img/832-0.jpg",
+    "img/832-1.jpg",
+    "img/832-2.jpg",
+    "img/832-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/832",
+   "date": "2026-12-10",
+   "desc_en": "Condition — see photos."
+  },
+  {
+   "id": 828,
+   "brand": "Number (N)ine",
+   "name": "Number (N)ine Shield Sleeveless Hoodie",
+   "type": "худи",
+   "price": 5000,
+   "size": "L",
+   "cond": "Perfect",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/828-0.jpg",
+    "img/828-1.jpg",
+    "img/828-2.jpg",
+    "img/828-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/828",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 825,
+   "brand": "Hysteric Glamour",
+   "name": "Hysteric Glamour Long Sleeve with an old tag",
+   "type": "лонгслив",
+   "price": 4800,
+   "size": "L",
+   "cond": "9.5/10",
+   "status": "transit",
+   "desc": "",
+   "photos": [
+    "img/825-0.jpg",
+    "img/825-1.jpg",
+    "img/825-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/825",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 822,
+   "brand": "GOA",
+   "name": "GOA Plaid Shirt",
+   "type": "рубашка",
+   "price": 1500,
+   "size": "M",
+   "cond": "Vintage",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/822-0.jpg",
+    "img/822-1.jpg",
+    "img/822-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/822",
+   "date": "2026-12-10"
+  },
+  {
    "id": 778,
    "brand": "GOA",
    "name": "GOA Alaska Puffer",
