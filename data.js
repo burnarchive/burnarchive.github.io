@@ -721,25 +721,6 @@ window.SHOP_DATA = {
    "date": "2026-11-19"
   },
   {
-   "id": 636,
-   "brand": "Kris Van Assche",
-   "name": "Kris Van Assche",
-   "type": "обувь",
-   "price": 8500,
-   "size": "40",
-   "cond": "9.5",
-   "status": "in",
-   "desc": "",
-   "photos": [
-    "img/636-0.jpg",
-    "img/636-1.jpg",
-    "img/636-2.jpg",
-    "img/636-3.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/636",
-   "date": "2026-11-17"
-  },
-  {
    "id": 299,
    "brand": "Number (N)ine",
    "name": "Number (N)ine High Zip Shoes 08FW",
