@@ -615,7 +615,7 @@ window.SHOP_DATA = {
    "brand": "Hysteric Glamour",
    "name": "Hysteric Glamour ballhog Puffer",
    "type": "куртка",
-   "price": 6500,
+   "price": 8000,
    "size": "M",
    "cond": "10",
    "status": "in",
