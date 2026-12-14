@@ -310,7 +310,7 @@ window.SHOP_DATA = {
    "price": 2000,
    "size": "M",
    "cond": "10",
-   "status": "in",
+   "status": "sold",
    "desc": "Замеры: длина 71 см, ширина 50 см, рукав 64 см, плечи 47 см.",
    "photos": [
     "img/731-0.jpg",
