@@ -271,3 +271,6 @@ select:focus{border-color:var(--flame)}
 .lang button.on{background:var(--fire);color:#160804}
 @media(max-width:520px){.lang{margin-left:10px}.lang button{padding:6px 8px;font-size:11px}}
 .top .nav{margin-left:auto}
+.cat-h{grid-column:1/-1;margin:26px 0 -4px;font-family:var(--display);font-size:clamp(20px,2.6vw,28px);letter-spacing:-.02em;text-transform:uppercase;color:#fff;display:flex;align-items:baseline;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.cat-h:first-child{margin-top:0}
+.cat-h sup{font-size:.5em;color:#ff7a1a;font-family:"Inter Tight",sans-serif;font-weight:700}

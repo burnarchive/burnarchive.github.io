@@ -20,9 +20,9 @@
   const TYPE_EN = { 'футболка': 'T-shirt', 'рубашка': 'shirt', 'лонгслив': 'longsleeve', 'худи': 'hoodie', 'свитшот': 'sweatshirt',
     'джинсы': 'jeans', 'куртка': 'jacket', 'обувь': 'shoes', 'аксессуары': 'accessories' };
   const TYPES = [
-    ['', L('Всё', 'All')], ['tops', L('Футболки и рубашки', 'Tees & shirts'), ['футболка', 'рубашка', 'лонгслив']],
-    ['sweat', L('Худи и свитшоты', 'Hoodies & sweats'), ['худи', 'свитшот']], ['jeans', L('Джинсы', 'Jeans'), ['джинсы']],
-    ['outer', L('Куртки', 'Jackets'), ['куртка']], ['shoes', L('Обувь', 'Shoes'), ['обувь']], ['acc', L('Аксессуары', 'Accessories'), ['аксессуары']]
+    ['', L('Всё', 'All')], ['outer', L('Куртки', 'Jackets'), ['куртка']],
+    ['sweat', L('Худи и свитшоты', 'Hoodies & sweats'), ['худи', 'свитшот']], ['tops', L('Футболки и рубашки', 'Tees & shirts'), ['футболка', 'рубашка', 'лонгслив']],
+    ['jeans', L('Джинсы', 'Jeans'), ['джинсы']], ['shoes', L('Обувь', 'Shoes'), ['обувь']], ['acc', L('Аксессуары', 'Accessories'), ['аксессуары']]
   ];
   const state = { q: '', brand: '', type: '', st: '', sort: 'new' };
   const EUR = 49.61; // курс НБУ, грн за 1 €
@@ -117,7 +117,18 @@
     const scarf = p => /^Шарф/i.test(p.name);
     const hat = p => /^(Шапка|Морская фуражка|Sailor)/i.test(p.name);
     list = list.filter(p => !scarf(p) && !hat(p)).concat(list.filter(hat), list.filter(scarf));
-    $('#grid').innerHTML = list.map(card).join('');
+    let html;
+    if (!state.type) {
+      // «Всё»: вещи блоками по категориям, внутри — выбранная сортировка
+      const ORDER = ['outer', 'sweat', 'tops', 'jeans', 'shoes', 'acc'];
+      const groups = ORDER.map(k => TYPES.find(t => t[0] === k));
+      const known = new Set(groups.flatMap(g => g[2]));
+      const blocks = groups.map(([k, label, ts]) => [k, label, list.filter(p => ts.includes(p.type))])
+        .concat([['other', L('Другое', 'Other'), list.filter(p => !known.has(p.type))]]);
+      html = blocks.filter(b => b[2].length).map(([k, label, items]) =>
+        `<h3 class="cat-h" id="cat-${k}">${label} <sup>${items.length}</sup></h3>` + items.map(card).join('')).join('');
+    } else html = list.map(card).join('');
+    $('#grid').innerHTML = html;
     $('#empty').hidden = list.length > 0;
     $('#shopNum').textContent = list.length;
     observe();
