@@ -2,6 +2,63 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 875,
+   "brand": "Y-3",
+   "name": "Y-3 Black Shoes Ballhog Style",
+   "type": "обувь",
+   "price": 5800,
+   "size": "44",
+   "cond": "Good",
+   "status": "in",
+   "desc": "Состояние — смотри фото.",
+   "photos": [
+    "img/875-0.jpg",
+    "img/875-1.jpg",
+    "img/875-2.jpg",
+    "img/875-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/875",
+   "date": "2026-12-16",
+   "desc_en": "Condition — see photos."
+  },
+  {
+   "id": 864,
+   "brand": "No Name",
+   "name": "Music Belt Number (N)ine Type Black",
+   "type": "аксессуары",
+   "price": 800,
+   "size": "105cm",
+   "cond": "New",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/864-0.jpg",
+    "img/864-1.jpg",
+    "img/864-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/864",
+   "date": "2026-12-16"
+  },
+  {
+   "id": 869,
+   "brand": "Number (N)ine",
+   "name": "Number (N)ine Chain Tags Apple",
+   "type": "аксессуары",
+   "price": 1500,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "1× Nowhereman.",
+   "photos": [
+    "img/869-0.jpg",
+    "img/869-1.jpg",
+    "img/869-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/869",
+   "date": "2026-12-16",
+   "desc_en": "1× Nowhereman."
+  },
+  {
    "id": 840,
    "brand": "GOA",
    "name": "GOA Alaska Puffer",
@@ -247,7 +304,7 @@ window.SHOP_DATA = {
    "desc_en": "Price 950₴ per pendant, several in stock."
   },
   {
-   "id": 716,
+   "id": 861,
    "brand": "No Name",
    "name": "Music Belt Number (N)ine Type White",
    "type": "аксессуары",
@@ -257,12 +314,12 @@ window.SHOP_DATA = {
    "status": "in",
    "desc": "",
    "photos": [
-    "img/716-0.jpg",
-    "img/716-1.jpg",
-    "img/716-2.jpg"
+    "img/861-0.jpg",
+    "img/861-1.jpg",
+    "img/861-2.jpg"
    ],
-   "post": "https://t.me/burnarchive44/716",
-   "date": "2026-11-30"
+   "post": "https://t.me/burnarchive44/861",
+   "date": "2026-12-16"
   },
   {
    "id": 743,
@@ -704,21 +761,21 @@ window.SHOP_DATA = {
    "date": "2026-11-14"
   },
   {
-   "id": 641,
+   "id": 879,
    "brand": "Hysteric Glamour",
-   "name": "Hysteric Glamour Jacket",
+   "name": "Hysteric Glamour Destroy USA Jacket",
    "type": "куртка",
    "price": 6000,
-   "size": "M",
-   "cond": "Good",
-   "status": "transit",
+   "size": "M (fact M-L)",
+   "cond": "Perfect",
+   "status": "in",
    "desc": "",
    "photos": [
-    "img/641-0.jpg",
-    "img/641-1.jpg"
+    "img/879-0.jpg",
+    "img/879-1.jpg"
    ],
-   "post": "https://t.me/burnarchive44/641",
-   "date": "2026-11-19"
+   "post": "https://t.me/burnarchive44/879",
+   "date": "2026-12-16"
   },
   {
    "id": 299,
@@ -872,51 +929,41 @@ window.SHOP_DATA = {
    "date": "2026-11-10"
   },
   {
-   "id": 488,
+   "id": 858,
    "brand": "No Name",
    "name": "Saint Laurent Type Cowboy Shoes",
    "type": "обувь",
    "price": 2500,
-   "size": "27, 28, 28.5cm",
+   "size": "27, 28.5cm",
    "cond": "New",
    "status": "in",
    "desc": "",
    "photos": [
-    "img/488-0.jpg",
-    "img/488-1.jpg",
-    "img/488-2.jpg"
+    "img/858-0.jpg",
+    "img/858-1.jpg",
+    "img/858-2.jpg"
    ],
-   "post": "https://t.me/burnarchive44/488",
-   "date": "2026-11-10"
+   "post": "https://t.me/burnarchive44/858",
+   "date": "2026-12-16"
   },
   {
-   "id": 335,
+   "id": 872,
    "brand": "Number (N)ine",
-   "name": "Number (N)ine Chain Tags",
+   "name": "Number (N)ine Chain Tags Heart",
    "type": "аксессуары",
-   "price": 1400,
+   "price": 2200,
    "size": "One size",
-   "cond": "Яблоко — идеал, на сердце есть царапина",
+   "cond": "New",
    "status": "in",
-   "desc": "Один лот, две подвески — выбери нужную: Apple — 1 400 ₴, Heart — 2 500 ₴.",
+   "desc": "Цена за одну подвеску. В наличии: 2× Psychotherapy, 1× Borderline.",
    "photos": [
-    "img/335-0.jpg",
-    "img/335-1.jpg"
+    "img/872-0.jpg",
+    "img/872-1.jpg",
+    "img/872-2.jpg"
    ],
-   "post": "https://t.me/burnarchive44/335",
-   "date": "2026-10-20",
-   "options": [
-    {
-     "label": "Apple",
-     "price": 1400
-    },
-    {
-     "label": "Heart",
-     "price": 2500
-    }
-   ],
-   "cond_en": "Apple — perfect, Heart has a scratch",
-   "desc_en": "One lot, two pendants — pick one: Apple — €29, Heart — €51."
+   "post": "https://t.me/burnarchive44/872",
+   "date": "2026-12-16",
+   "desc_en": "Price per pendant. In stock: 2× Psychotherapy, 1× Borderline."
   },
   {
    "id": 402,
@@ -958,20 +1005,22 @@ window.SHOP_DATA = {
    "cond_en": "see photos"
   },
   {
-   "id": 640,
+   "id": 867,
    "brand": "Hysteric Glamour",
    "name": "Hysteric Glamour Hat",
    "type": "аксессуары",
    "price": 2000,
    "size": "One size",
-   "cond": "Good",
-   "status": "transit",
-   "desc": "",
+   "cond": "9.5/10",
+   "status": "in",
+   "desc": "Такая текстура вязки — с завода.",
    "photos": [
-    "img/640-0.jpg"
+    "img/867-0.jpg",
+    "img/867-1.jpg"
    ],
-   "post": "https://t.me/burnarchive44/640",
-   "date": "2026-11-19"
+   "post": "https://t.me/burnarchive44/867",
+   "date": "2026-12-16",
+   "desc_en": "The knit texture is factory-made."
   },
   {
    "id": 510,
