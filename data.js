@@ -136,25 +136,6 @@ window.SHOP_DATA = {
    "desc_en": "Condition — see photos."
   },
   {
-   "id": 828,
-   "brand": "Number (N)ine",
-   "name": "Number (N)ine Shield Sleeveless Hoodie",
-   "type": "худи",
-   "price": 5000,
-   "size": "L",
-   "cond": "Perfect",
-   "status": "in",
-   "desc": "",
-   "photos": [
-    "img/828-0.jpg",
-    "img/828-1.jpg",
-    "img/828-2.jpg",
-    "img/828-3.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/828",
-   "date": "2026-12-10"
-  },
-  {
    "id": 825,
    "brand": "Hysteric Glamour",
    "name": "Hysteric Glamour Long Sleeve with an old tag",
