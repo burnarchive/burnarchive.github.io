@@ -984,27 +984,6 @@ window.SHOP_DATA = {
    "eur": 20
   },
   {
-   "id": 477,
-   "brand": "Hysteric Glamour",
-   "name": "Hysteric Glamour Belt",
-   "type": "аксессуары",
-   "price": 2200,
-   "size": "105cm",
-   "cond": "по фото",
-   "status": "in",
-   "desc": "",
-   "photos": [
-    "img/477-0.jpg",
-    "img/477-1.jpg",
-    "img/477-2.jpg",
-    "img/477-3.jpg",
-    "img/477-4.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/477",
-   "date": "2026-11-10",
-   "cond_en": "see photos"
-  },
-  {
    "id": 867,
    "brand": "Hysteric Glamour",
    "name": "Hysteric Glamour Hat",
