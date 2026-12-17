@@ -2,6 +2,25 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 884,
+   "brand": "Hysteric Glamour",
+   "name": "Hysteric Glamour Military Jacket",
+   "type": "куртка",
+   "price": 5000,
+   "size": "M",
+   "cond": "Like 10",
+   "status": "transit",
+   "desc": "",
+   "photos": [
+    "img/884-0.jpg",
+    "img/884-1.jpg",
+    "img/884-2.jpg",
+    "img/884-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/884",
+   "date": "2026-12-17"
+  },
+  {
    "id": 875,
    "brand": "Y-3",
    "name": "Y-3 Black Shoes Ballhog Style",
