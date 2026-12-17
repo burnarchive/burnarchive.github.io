@@ -126,7 +126,7 @@
       const blocks = groups.map(([k, label, ts]) => [k, label, list.filter(p => ts.includes(p.type))])
         .concat([['other', L('Другое', 'Other'), list.filter(p => !known.has(p.type))]]);
       html = blocks.filter(b => b[2].length).map(([k, label, items]) =>
-        `<h3 class="cat-h" id="cat-${k}">${label} <sup>${items.length}</sup></h3>` + items.map(card).join('')).join('');
+        items.map(card).join('')).join('');
     } else html = list.map(card).join('');
     $('#grid').innerHTML = html;
     $('#empty').hidden = list.length > 0;
