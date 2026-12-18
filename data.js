@@ -675,7 +675,7 @@ window.SHOP_DATA = {
    "price": 8000,
    "size": "M",
    "cond": "10",
-   "status": "in",
+   "status": "sold",
    "desc": "Замеры: длина 65 см, ширина 50 см, плечи 41 см, рукав 62 см.",
    "photos": [
     "img/685-0.jpg",
@@ -684,7 +684,6 @@ window.SHOP_DATA = {
    ],
    "post": "https://t.me/burnarchive44/685",
    "date": "2026-11-24",
-   "sid": 999999,
    "desc_en": "Measurements: length 65 cm, width 50 cm, shoulders 41 cm, sleeve 62 cm."
   },
   {
