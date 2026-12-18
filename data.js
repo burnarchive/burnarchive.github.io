@@ -211,7 +211,7 @@ window.SHOP_DATA = {
    "brand": "Number (N)ine",
    "name": "Number (N)ine Basic Sweatshirt",
    "type": "свитшот",
-   "price": 2200,
+   "price": 2000,
    "size": "M-L",
    "cond": "10",
    "status": "in",
