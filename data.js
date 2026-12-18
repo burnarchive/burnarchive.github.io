@@ -706,23 +706,6 @@ window.SHOP_DATA = {
    "desc_en": "90s vibe item."
   },
   {
-   "id": 468,
-   "brand": "GOA",
-   "name": "GOA Puffer (Gore-Tex)",
-   "type": "куртка",
-   "price": 6500,
-   "size": "M",
-   "cond": "10",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/468-0.jpg",
-    "img/468-1.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/468",
-   "date": "2026-11-10"
-  },
-  {
    "id": 470,
    "brand": "Number (N)ine",
    "name": "Number (N)ine Puffer",
