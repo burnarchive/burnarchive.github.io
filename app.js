@@ -114,9 +114,13 @@
     if (state.sort === 'new') list.sort((a, b) => (b.sid || b.id) - (a.sid || a.id));
     if (state.sort === 'cheap') list.sort((a, b) => (a.price || 1e9) - (b.price || 1e9));
     if (state.sort === 'exp') list.sort((a, b) => b.price - a.price);
-    const scarf = p => /^Шарф/i.test(p.name);
-    const hat = p => /^(Шапка|Морская фуражка|Sailor)/i.test(p.name);
-    list = list.filter(p => !scarf(p) && !hat(p)).concat(list.filter(hat), list.filter(scarf));
+    // аксессуары: цепочки → шапки → ремни → шарфы → остальное
+    const accRank = p => p.type !== 'аксессуары' ? 0
+      : /chain|tags/i.test(p.name) ? 1
+      : /hat|шапка|фуражка|sailor|cap/i.test(p.name) ? 2
+      : /belt|ремень/i.test(p.name) ? 3
+      : /шарф|scarf/i.test(p.name) ? 4 : 5;
+    list = list.map((p, i) => [p, i]).sort((a, b) => accRank(a[0]) - accRank(b[0]) || a[1] - b[1]).map(x => x[0]);
     let html;
     if (!state.type) {
       // «Всё»: вещи блоками по категориям, внутри — выбранная сортировка
