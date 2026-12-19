@@ -1051,7 +1051,7 @@ window.SHOP_DATA = {
    "price": 900,
    "size": "One size",
    "cond": "New",
-   "status": "in",
+   "status": "sold",
    "desc": "При покупке любой шмотки — 650₴.",
    "photos": [
     "img/494-0.jpg",
@@ -1071,7 +1071,7 @@ window.SHOP_DATA = {
    "price": 900,
    "size": "One size",
    "cond": "New",
-   "status": "in",
+   "status": "sold",
    "desc": "При покупке любой шмотки — 650₴.",
    "photos": [
     "img/497-0.jpg",
