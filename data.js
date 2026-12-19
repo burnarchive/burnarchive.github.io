@@ -294,8 +294,8 @@ window.SHOP_DATA = {
    "status": "in",
    "desc": "Цена 950₴ за одну подвеску, в наличии несколько.",
    "photos": [
-    "img/788-0.jpg",
     "img/788-1.jpg",
+    "img/788-0.jpg",
     "img/788-2.jpg",
     "img/788-3.jpg"
    ],
