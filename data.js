@@ -1014,8 +1014,8 @@ window.SHOP_DATA = {
    "status": "in",
    "desc": "При покупке любой шмотки — 400₴.",
    "photos": [
-    "img/513-0.jpg",
     "img/513-1.jpg",
+    "img/513-0.jpg",
     "img/513-2.jpg"
    ],
    "post": "https://t.me/burnarchive44/513",
@@ -1034,8 +1034,8 @@ window.SHOP_DATA = {
    "status": "in",
    "desc": "",
    "photos": [
-    "img/341-0.jpg",
     "img/341-1.jpg",
+    "img/341-0.jpg",
     "img/341-2.jpg",
     "img/341-3.jpg"
    ],
