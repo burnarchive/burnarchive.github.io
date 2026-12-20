@@ -176,7 +176,7 @@ window.SHOP_DATA = {
    "brand": "GOA",
    "name": "GOA Alaska Puffer",
    "type": "куртка",
-   "price": 4000,
+   "price": 2000,
    "size": "XS-S",
    "cond": "Good",
    "status": "in",
