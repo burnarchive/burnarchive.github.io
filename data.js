@@ -2,6 +2,24 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 895,
+   "brand": "Hysteric Glamour",
+   "name": "Hysteric Glamour Puffer",
+   "type": "куртка",
+   "price": 5000,
+   "size": "Free",
+   "cond": "10/10",
+   "status": "in",
+   "desc": "Плечи 40 см",
+   "photos": [
+    "img/895-0.jpg",
+    "img/895-1.jpg",
+    "img/895-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/895",
+   "date": "2026-12-20"
+  },
+  {
    "id": 884,
    "brand": "Hysteric Glamour",
    "name": "Hysteric Glamour Military Jacket",
