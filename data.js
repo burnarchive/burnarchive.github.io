@@ -951,7 +951,7 @@ window.SHOP_DATA = {
    "brand": "Number (N)ine",
    "name": "Number (N)ine Chain Tags Heart",
    "type": "аксессуары",
-   "price": 2200,
+   "price": 3600,
    "size": "One size",
    "cond": "New",
    "status": "in",
@@ -963,7 +963,8 @@ window.SHOP_DATA = {
    ],
    "post": "https://t.me/burnarchive44/872",
    "date": "2026-12-16",
-   "desc_en": "Price per pendant. In stock: 2× Psychotherapy, 1× Borderline."
+   "desc_en": "Price per pendant. In stock: 2× Psychotherapy, 1× Borderline.",
+   "eur": 75
   },
   {
    "id": 402,
