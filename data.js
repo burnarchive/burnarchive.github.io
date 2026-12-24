@@ -291,7 +291,7 @@ window.SHOP_DATA = {
    "price": 2000,
    "size": "One size",
    "cond": "New",
-   "status": "in",
+   "status": "sold",
    "desc": "",
    "photos": [
     "img/792-0.jpg",
