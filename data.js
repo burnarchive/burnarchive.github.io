@@ -2,6 +2,239 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 1004,
+   "brand": "Dolce & Gabbana",
+   "name": "Dolce & Gabbana 2000s Double Layer Puffer",
+   "type": "куртка",
+   "price": 0,
+   "size": "M (fact L)",
+   "cond": "Like New",
+   "status": "in",
+   "desc": "Цена — оффер в лс.",
+   "photos": [
+    "img/1004-0.jpg",
+    "img/1004-1.jpg",
+    "img/1004-2.jpg",
+    "img/1004-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1004",
+   "date": "2026-12-25",
+   "desc_en": "Price: send your offer in DM."
+  },
+  {
+   "id": 1000,
+   "brand": "No Name",
+   "name": "Gothic Biker Belted Captain Cap",
+   "type": "аксессуары",
+   "price": 1000,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "С боковой пряжкой и люверсами.",
+   "photos": [
+    "img/1000-0.jpg",
+    "img/1000-1.jpg",
+    "img/1000-2.jpg",
+    "img/1000-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1000",
+   "date": "2026-12-25",
+   "desc_en": "Side buckle and eyelets.",
+   "eur": 20
+  },
+  {
+   "id": 995,
+   "brand": "John Galliano",
+   "name": "John Galliano Skinny Jeans",
+   "type": "джинсы",
+   "price": 2650,
+   "size": "S-M",
+   "cond": "На фото",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/995-0.jpg",
+    "img/995-1.jpg",
+    "img/995-2.jpg",
+    "img/995-3.jpg",
+    "img/995-4.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/995",
+   "date": "2026-12-25",
+   "cond_en": "See photos",
+   "eur": 56
+  },
+  {
+   "id": 992,
+   "brand": "Tornado Mart",
+   "name": "Tornado Mart Tee",
+   "type": "футболка",
+   "price": 2800,
+   "size": "M (fact S-M)",
+   "cond": "Good",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/992-1.jpg",
+    "img/992-2.jpg",
+    "img/992-0.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/992",
+   "date": "2026-12-25",
+   "eur": 60
+  },
+  {
+   "id": 988,
+   "brand": "Yohji Yamamoto",
+   "name": "Yohji Yamamoto x xVESSEL High Shoes",
+   "type": "обувь",
+   "price": 8000,
+   "size": "43 (28cm)",
+   "cond": "New",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/988-0.jpg",
+    "img/988-1.jpg",
+    "img/988-2.jpg",
+    "img/988-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/988",
+   "date": "2026-12-25"
+  },
+  {
+   "id": 984,
+   "brand": "Diesel",
+   "name": "Diesel Hoodie 10s",
+   "type": "худи",
+   "price": 3500,
+   "size": "L",
+   "cond": "Good",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/984-0.jpg",
+    "img/984-1.jpg",
+    "img/984-2.jpg",
+    "img/984-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/984",
+   "date": "2026-12-25"
+  },
+  {
+   "id": 980,
+   "brand": "No Name",
+   "name": "Balmain Type Biker Jeans",
+   "type": "джинсы",
+   "price": 4000,
+   "size": "L",
+   "cond": "Like New",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/980-0.jpg",
+    "img/980-1.jpg",
+    "img/980-2.jpg",
+    "img/980-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/980",
+   "date": "2026-12-25",
+   "eur": 85
+  },
+  {
+   "id": 978,
+   "brand": "Dior",
+   "name": "Dior Leather Belt",
+   "type": "аксессуары",
+   "price": 1500,
+   "size": "115cm",
+   "cond": "На фото",
+   "status": "in",
+   "desc": "Бляшка ремня оригинальная, сам ремень нет: заменённый, кожаный.",
+   "photos": [
+    "img/978-0.jpg",
+    "img/978-1.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/978",
+   "date": "2026-12-25",
+   "cond_en": "See photos",
+   "desc_en": "The buckle is original; the strap is not: it is a leather replacement."
+  },
+  {
+   "id": 972,
+   "brand": "Diesel",
+   "name": "Diesel AW13 Leather Boots",
+   "type": "обувь",
+   "price": 5000,
+   "size": "43 (28cm)",
+   "cond": "9/10",
+   "status": "transit",
+   "desc": "",
+   "photos": [
+    "img/972-0.jpg",
+    "img/972-1.jpg",
+    "img/972-2.jpg",
+    "img/972-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/972",
+   "date": "2026-12-25",
+   "eur": 105
+  },
+  {
+   "id": 970,
+   "brand": "Hysteric Glamour",
+   "name": "Hysteric Glamour Jeans",
+   "type": "джинсы",
+   "price": 4200,
+   "size": "M",
+   "cond": "10/10",
+   "status": "transit",
+   "desc": "",
+   "photos": [
+    "img/970-0.jpg",
+    "img/970-1.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/970",
+   "date": "2026-12-25",
+   "eur": 90
+  },
+  {
+   "id": 968,
+   "brand": "Number (N)ine",
+   "name": "Number (N)ine Gloves",
+   "type": "аксессуары",
+   "price": 4500,
+   "size": "M",
+   "cond": "Like 10",
+   "status": "transit",
+   "desc": "",
+   "photos": [
+    "img/968-0.jpg",
+    "img/968-1.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/968",
+   "date": "2026-12-25",
+   "eur": 95
+  },
+  {
+   "id": 966,
+   "brand": "Dolce & Gabbana",
+   "name": "Dolce & Gabbana FW2005 Runway Jeans",
+   "type": "джинсы",
+   "price": 8500,
+   "size": "M",
+   "cond": "9.5/10",
+   "status": "transit",
+   "desc": "",
+   "photos": [
+    "img/966-0.jpg",
+    "img/966-1.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/966",
+   "date": "2026-12-25",
+   "eur": 180
+  },
+  {
    "id": 895,
    "brand": "Hysteric Glamour",
    "name": "Hysteric Glamour Puffer",
@@ -487,25 +720,6 @@ window.SHOP_DATA = {
    "date": "2026-11-10"
   },
   {
-   "id": 466,
-   "brand": "Tornado Mart",
-   "name": "Tornado Mart Tee (if6was9 / 14th type)",
-   "type": "футболка",
-   "price": 3000,
-   "size": "M",
-   "cond": "9/10",
-   "status": "transit",
-   "desc": "Винтажно выглядит — считаю это не минус.",
-   "photos": [
-    "img/466-0.jpg",
-    "img/466-1.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/466",
-   "date": "2026-11-10",
-   "desc_en": "Looks vintage — not a minus in my opinion.",
-   "eur": 62
-  },
-  {
    "id": 594,
    "brand": "Number (N)ine",
    "name": "Number (N)ine Gotham City Hoodie",
@@ -852,27 +1066,6 @@ window.SHOP_DATA = {
    ],
    "post": "https://t.me/burnarchive44/396",
    "date": "2026-10-26"
-  },
-  {
-   "id": 581,
-   "brand": "Yohji Yamamoto",
-   "name": "Yohji Yamamoto x VESSEL Shoes",
-   "type": "обувь",
-   "price": 0,
-   "size": "27cm",
-   "cond": "Like 10",
-   "status": "transit",
-   "desc": "Цена — оффер в лс.",
-   "photos": [
-    "img/581-0.jpg",
-    "img/581-1.jpg",
-    "img/581-2.jpg",
-    "img/581-3.jpg",
-    "img/581-4.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/581",
-   "date": "2026-11-14",
-   "desc_en": "Price — make an offer in DM."
   },
   {
    "id": 337,
