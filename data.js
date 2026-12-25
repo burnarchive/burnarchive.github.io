@@ -84,7 +84,7 @@ window.SHOP_DATA = {
    "price": 1500,
    "size": "One size",
    "cond": "New",
-   "status": "in",
+   "status": "sold",
    "desc": "1× Nowhereman.",
    "photos": [
     "img/869-0.jpg",
