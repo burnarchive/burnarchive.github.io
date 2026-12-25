@@ -121,17 +121,20 @@
       : /belt|ремень/i.test(p.name) ? 3
       : /шарф|scarf/i.test(p.name) ? 4 : 5;
     list = list.map((p, i) => [p, i]).sort((a, b) => accRank(a[0]) - accRank(b[0]) || a[1] - b[1]).map(x => x[0]);
+    // pin: закреплённая вещь — самая первая (при сортировке «сначала новые»)
+    const top1 = state.sort === 'new' ? list.filter(p => p.pin) : [];
+    const rest = list.filter(p => !top1.includes(p));
     let html;
     if (!state.type) {
       // «Всё»: вещи блоками по категориям, внутри — выбранная сортировка
       const ORDER = ['outer', 'sweat', 'tops', 'jeans', 'shoes', 'acc'];
       const groups = ORDER.map(k => TYPES.find(t => t[0] === k));
       const known = new Set(groups.flatMap(g => g[2]));
-      const blocks = groups.map(([k, label, ts]) => [k, label, list.filter(p => ts.includes(p.type))])
-        .concat([['other', L('Другое', 'Other'), list.filter(p => !known.has(p.type))]]);
-      html = blocks.filter(b => b[2].length).map(([k, label, items]) =>
+      const blocks = groups.map(([k, label, ts]) => [k, label, rest.filter(p => ts.includes(p.type))])
+        .concat([['other', L('Другое', 'Other'), rest.filter(p => !known.has(p.type))]]);
+      html = top1.map(card).join('') + blocks.filter(b => b[2].length).map(([k, label, items]) =>
         items.map(card).join('')).join('');
-    } else html = list.map(card).join('');
+    } else html = top1.concat(rest).map(card).join('');
     $('#grid').innerHTML = html;
     $('#empty').hidden = list.length > 0;
     $('#shopNum').textContent = list.length;

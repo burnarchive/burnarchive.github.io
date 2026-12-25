@@ -218,6 +218,7 @@ window.SHOP_DATA = {
   },
   {
    "id": 966,
+   "pin": true,
    "brand": "Dolce & Gabbana",
    "name": "Dolce & Gabbana FW2005 Runway Jeans",
    "type": "джинсы",
