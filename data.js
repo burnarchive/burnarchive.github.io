@@ -221,7 +221,7 @@ window.SHOP_DATA = {
    "brand": "Dolce & Gabbana",
    "name": "Dolce & Gabbana FW2005 Runway Jeans",
    "type": "джинсы",
-   "price": 8500,
+   "price": 10500,
    "size": "M",
    "cond": "9.5/10",
    "status": "transit",
@@ -232,7 +232,7 @@ window.SHOP_DATA = {
    ],
    "post": "https://t.me/burnarchive44/966",
    "date": "2026-12-25",
-   "eur": 180
+   "eur": 220
   },
   {
    "id": 895,
