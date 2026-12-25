@@ -105,8 +105,8 @@ window.SHOP_DATA = {
   {
    "id": 984,
    "brand": "Diesel",
-   "name": "Diesel Hoodie 10s",
-   "type": "худи",
+   "name": "Diesel Zip Long Sleeve 10s",
+   "type": "лонгслив",
    "price": 3500,
    "size": "L",
    "cond": "Good",
