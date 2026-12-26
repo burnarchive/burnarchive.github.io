@@ -243,7 +243,7 @@ window.SHOP_DATA = {
    "price": 5000,
    "size": "Free",
    "cond": "10/10",
-   "status": "in",
+   "status": "sold",
    "desc": "Плечи 40 см",
    "photos": [
     "img/895-0.jpg",
