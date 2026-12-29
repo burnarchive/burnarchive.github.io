@@ -29,7 +29,7 @@ window.SHOP_DATA = {
    "brand": "Diet Butcher Slim Skin",
    "name": "Diet Butcher Slim Skin High Top Shoes",
    "type": "обувь",
-   "price": 16000,
+   "price": 22000,
    "size": "42 (27.5cm)",
    "cond": "8/10, смотри фото",
    "status": "transit",
@@ -45,7 +45,7 @@ window.SHOP_DATA = {
    ],
    "post": "https://t.me/burnarchive44/1053",
    "date": "2026-12-29",
-   "eur": 330,
+   "eur": 455,
    "cond_en": "8/10, check photos",
    "desc_en": "The upper heels always look like this on Diet Butcher pairs. No other obvious flaws."
   },
