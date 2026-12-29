@@ -12,10 +12,10 @@ window.SHOP_DATA = {
    "status": "transit",
    "desc": "",
    "photos": [
+    "img/1060-3.jpg",
     "img/1060-0.jpg",
     "img/1060-1.jpg",
     "img/1060-2.jpg",
-    "img/1060-3.jpg",
     "img/1060-4.jpg",
     "img/1060-5.jpg",
     "img/1060-6.jpg"
