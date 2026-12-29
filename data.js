@@ -2,6 +2,104 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 1035,
+   "brand": "No Name",
+   "name": "Шарф серый #2",
+   "type": "аксессуары",
+   "price": 900,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "При покупке любой шмотки — 700₴.",
+   "photos": [
+    "img/1035-0.jpg",
+    "img/1035-1.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1035",
+   "date": "2026-12-28",
+   "name_en": "Grey Scarf #2",
+   "desc_en": "With any clothing purchase — 700₴ (€15)."
+  },
+  {
+   "id": 1033,
+   "brand": "No Name",
+   "name": "Шарф серый #1",
+   "type": "аксессуары",
+   "price": 900,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "При покупке любой шмотки — 700₴.",
+   "photos": [
+    "img/1033-0.jpg",
+    "img/1033-1.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1033",
+   "date": "2026-12-28",
+   "name_en": "Grey Scarf #1",
+   "desc_en": "With any clothing purchase — 700₴ (€15)."
+  },
+  {
+   "id": 1030,
+   "brand": "No Name",
+   "name": "Шарф коричневый",
+   "type": "аксессуары",
+   "price": 900,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "При покупке любой шмотки — 700₴.",
+   "photos": [
+    "img/1030-0.jpg",
+    "img/1030-1.jpg",
+    "img/1030-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1030",
+   "date": "2026-12-28",
+   "name_en": "Brown Scarf",
+   "desc_en": "With any clothing purchase — 700₴ (€15)."
+  },
+  {
+   "id": 1027,
+   "brand": "No Name",
+   "name": "Шарф белый",
+   "type": "аксессуары",
+   "price": 900,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "При покупке любой шмотки — 750₴.",
+   "photos": [
+    "img/1027-0.jpg",
+    "img/1027-1.jpg",
+    "img/1027-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1027",
+   "date": "2026-12-28",
+   "name_en": "White Scarf",
+   "desc_en": "With any clothing purchase — 750₴ (€16)."
+  },
+  {
+   "id": 1024,
+   "brand": "No Name",
+   "name": "Шарф зелёный",
+   "type": "аксессуары",
+   "price": 900,
+   "size": "One size",
+   "cond": "New",
+   "status": "in",
+   "desc": "При покупке любой шмотки — 700₴.",
+   "photos": [
+    "img/1024-0.jpg",
+    "img/1024-1.jpg",
+    "img/1024-2.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1024",
+   "date": "2026-12-28",
+   "name_en": "Green Scarf",
+   "desc_en": "With any clothing purchase — 700₴ (€15)."
+  },
+  {
    "id": 1004,
    "brand": "Dolce & Gabbana",
    "name": "Dolce & Gabbana 2000s Double Layer Puffer",
@@ -572,26 +670,6 @@ window.SHOP_DATA = {
    ],
    "post": "https://t.me/burnarchive44/861",
    "date": "2026-12-16"
-  },
-  {
-   "id": 743,
-   "brand": "No Name",
-   "name": "Шарф белый",
-   "type": "аксессуары",
-   "price": 900,
-   "size": "One size",
-   "cond": "New",
-   "status": "in",
-   "desc": "При покупке любой шмотки — 750₴.",
-   "photos": [
-    "img/743-0.jpg",
-    "img/743-1.jpg",
-    "img/743-2.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/743",
-   "date": "2026-11-29",
-   "name_en": "White Scarf",
-   "desc_en": "With any clothing purchase — 750₴ (€16)."
   },
   {
    "id": 668,
@@ -1315,46 +1393,6 @@ window.SHOP_DATA = {
    "post": "https://t.me/burnarchive44/500",
    "date": "2026-11-10",
    "name_en": "Beige Scarf #2",
-   "desc_en": "With any clothing purchase — 650₴ (€14)."
-  },
-  {
-   "id": 504,
-   "brand": "No Name",
-   "name": "Шарф коричнево-бежевый",
-   "type": "аксессуары",
-   "price": 900,
-   "size": "One size",
-   "cond": "New",
-   "status": "in",
-   "desc": "При покупке любой шмотки — 650₴.",
-   "photos": [
-    "img/504-0.jpg",
-    "img/504-1.jpg",
-    "img/504-2.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/504",
-   "date": "2026-11-10",
-   "name_en": "Brown-Beige Scarf",
-   "desc_en": "With any clothing purchase — 650₴ (€14)."
-  },
-  {
-   "id": 545,
-   "brand": "No Name",
-   "name": "Шарф зелёный",
-   "type": "аксессуары",
-   "price": 900,
-   "size": "One size",
-   "cond": "New",
-   "status": "in",
-   "desc": "При покупке любой шмотки — 650₴.",
-   "photos": [
-    "img/545-0.jpg",
-    "img/545-1.jpg",
-    "img/545-2.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/545",
-   "date": "2026-11-10",
-   "name_en": "Green Scarf",
    "desc_en": "With any clothing purchase — 650₴ (€14)."
   },
   {
