@@ -692,7 +692,7 @@ window.SHOP_DATA = {
    "price": 6500,
    "size": "L (fact M)",
    "cond": "10",
-   "status": "in",
+   "status": "sold",
    "desc": "Подкладку из натурального меха можно снять — она на пуговицах. Сидит отлично.",
    "photos": [
     "img/795-0.jpg",
