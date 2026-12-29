@@ -2,6 +2,47 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 1047,
+   "brand": "Kris Van Assche",
+   "name": "Kris Van Assche Shoes",
+   "type": "обувь",
+   "price": 12000,
+   "size": "44 (28-28.5cm)",
+   "cond": "Good, смотри фото",
+   "status": "in",
+   "desc": "Можно предложить свою цену.",
+   "photos": [
+    "img/1047-0.jpg",
+    "img/1047-1.jpg",
+    "img/1047-2.jpg",
+    "img/1047-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1047",
+   "date": "2026-12-29",
+   "cond_en": "Good, check photos",
+   "desc_en": "Open to offers."
+  },
+  {
+   "id": 1043,
+   "brand": "GOA",
+   "name": "GOA Orange/Beige Puffer",
+   "type": "куртка",
+   "price": 5500,
+   "size": "M",
+   "cond": "Like New",
+   "status": "in",
+   "desc": "Замеры: ширина груди 48 см, ширина плеч 43 см, длина 64 см.",
+   "photos": [
+    "img/1043-0.jpg",
+    "img/1043-1.jpg",
+    "img/1043-2.jpg",
+    "img/1043-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1043",
+   "date": "2026-12-29",
+   "desc_en": "Measurements: chest width 48 cm, shoulder width 43 cm, length 64 cm."
+  },
+  {
    "id": 1035,
    "brand": "No Name",
    "name": "Шарф серый #2",
@@ -708,43 +749,6 @@ window.SHOP_DATA = {
    "post": "https://t.me/burnarchive44/731",
    "date": "2026-11-27",
    "desc_en": "Measurements: length 71 cm, width 50 cm, sleeve 64 cm, shoulders 47 cm."
-  },
-  {
-   "id": 663,
-   "brand": "Kris Van Assche",
-   "name": "Kris Van Assche Shoes",
-   "type": "обувь",
-   "price": 0,
-   "size": "44 (28.5cm)",
-   "cond": "Сейчас дал бы 9, они просто грязные — как приедут, вымою до блеска",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/663-0.jpg",
-    "img/663-1.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/663",
-   "date": "2026-11-21",
-   "cond_en": "I’d give 9 right now, they’re just dirty — will clean them to shine when they arrive"
-  },
-  {
-   "id": 658,
-   "brand": "GOA",
-   "name": "GOA Alaska Puffer",
-   "type": "куртка",
-   "price": 6500,
-   "size": "M",
-   "cond": "Perfect",
-   "status": "transit",
-   "desc": "Замеры: ширина груди 48 см, ширина плеч 43 см, длина 64 см.",
-   "photos": [
-    "img/658-0.jpg",
-    "img/658-1.jpg",
-    "img/658-2.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/658",
-   "date": "2026-11-21",
-   "desc_en": "Measurements: chest width 48 cm, shoulder width 43 cm, length 64 cm."
   },
   {
    "id": 400,
