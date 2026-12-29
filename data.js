@@ -2,6 +2,54 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 1060,
+   "brand": "Dolce & Gabbana",
+   "name": "Dolce & Gabbana High Top Shoes",
+   "type": "обувь",
+   "price": 9900,
+   "size": "42 (27.5cm)",
+   "cond": "Very Good",
+   "status": "transit",
+   "desc": "",
+   "photos": [
+    "img/1060-0.jpg",
+    "img/1060-1.jpg",
+    "img/1060-2.jpg",
+    "img/1060-3.jpg",
+    "img/1060-4.jpg",
+    "img/1060-5.jpg",
+    "img/1060-6.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1060",
+   "date": "2026-12-29",
+   "eur": 210
+  },
+  {
+   "id": 1053,
+   "brand": "Diet Butcher Slim Skin",
+   "name": "Diet Butcher Slim Skin High Top Shoes",
+   "type": "обувь",
+   "price": 12000,
+   "size": "42 (27.5cm)",
+   "cond": "8/10, смотри фото",
+   "status": "transit",
+   "desc": "У Diet Butcher всегда такие верхние задники. Больше явных дефектов нет.",
+   "photos": [
+    "img/1053-0.jpg",
+    "img/1053-1.jpg",
+    "img/1053-2.jpg",
+    "img/1053-3.jpg",
+    "img/1053-4.jpg",
+    "img/1053-5.jpg",
+    "img/1053-6.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1053",
+   "date": "2026-12-29",
+   "eur": 250,
+   "cond_en": "8/10, check photos",
+   "desc_en": "The upper heels always look like this on Diet Butcher pairs. No other obvious flaws."
+  },
+  {
    "id": 1047,
    "brand": "Kris Van Assche",
    "name": "Kris Van Assche Shoes",
