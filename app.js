@@ -120,13 +120,13 @@
       : /hat|шапка|фуражка|sailor|cap/i.test(p.name) ? 2
       : /belt|ремень/i.test(p.name) ? 3
       : /шарф|scarf/i.test(p.name) ? 4 : 5;
-    list = list.map((p, i) => [p, i]).sort((a, b) => accRank(a[0]) - accRank(b[0]) || a[1] - b[1]).map(x => x[0]);
+    if (state.sort === 'new') list = list.map((p, i) => [p, i]).sort((a, b) => accRank(a[0]) - accRank(b[0]) || a[1] - b[1]).map(x => x[0]);
     // pin: закреплённая вещь — самая первая (при сортировке «сначала новые»)
     const top1 = state.sort === 'new' ? list.filter(p => p.pin) : [];
     const rest = list.filter(p => !top1.includes(p));
     let html;
-    if (!state.type) {
-      // «Всё»: вещи блоками по категориям, внутри — выбранная сортировка
+    if (!state.type && state.sort === 'new') {
+      // «Всё»: вещи блоками по категориям, внутри — новые сверху; при сортировке по цене всё идёт одним списком
       const ORDER = ['outer', 'sweat', 'tops', 'jeans', 'shoes', 'acc'];
       const groups = ORDER.map(k => TYPES.find(t => t[0] === k));
       const known = new Set(groups.flatMap(g => g[2]));
