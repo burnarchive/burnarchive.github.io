@@ -193,11 +193,11 @@ window.SHOP_DATA = {
    "brand": "Dolce & Gabbana",
    "name": "Dolce & Gabbana 2000s Double Layer Puffer",
    "type": "куртка",
-   "price": 0,
+   "price": 8000,
    "size": "M (fact L)",
    "cond": "Like New",
    "status": "in",
-   "desc": "Цена — оффер в лс.",
+   "desc": "",
    "photos": [
     "img/1004-0.jpg",
     "img/1004-1.jpg",
@@ -206,7 +206,7 @@ window.SHOP_DATA = {
    ],
    "post": "https://t.me/burnarchive44/1004",
    "date": "2026-12-25",
-   "desc_en": "Price: send your offer in DM."
+   "desc_en": ""
   },
   {
    "id": 1000,
