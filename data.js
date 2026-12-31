@@ -2,6 +2,26 @@ window.SHOP_DATA = {
  "updated": "2026-11-19",
  "products": [
   {
+   "id": 1080,
+   "brand": "Hysteric Glamour",
+   "name": "Hysteric Glamour Long Sleeve with an old tag",
+   "type": "лонгслив",
+   "price": 5000,
+   "size": "L",
+   "cond": "9.5/10",
+   "status": "in",
+   "desc": "",
+   "photos": [
+    "img/1080-0.jpg",
+    "img/1080-1.jpg",
+    "img/1080-2.jpg",
+    "img/1080-3.jpg"
+   ],
+   "post": "https://t.me/burnarchive44/1080",
+   "date": "2026-12-31",
+   "eur": 105
+  },
+  {
    "id": 1060,
    "brand": "Dolce & Gabbana",
    "name": "Dolce & Gabbana High Top Shoes",
@@ -573,24 +593,6 @@ window.SHOP_DATA = {
    "post": "https://t.me/burnarchive44/832",
    "date": "2026-12-10",
    "desc_en": "Condition — see photos."
-  },
-  {
-   "id": 825,
-   "brand": "Hysteric Glamour",
-   "name": "Hysteric Glamour Long Sleeve with an old tag",
-   "type": "лонгслив",
-   "price": 4800,
-   "size": "L",
-   "cond": "9.5/10",
-   "status": "transit",
-   "desc": "",
-   "photos": [
-    "img/825-0.jpg",
-    "img/825-1.jpg",
-    "img/825-2.jpg"
-   ],
-   "post": "https://t.me/burnarchive44/825",
-   "date": "2026-12-10"
   },
   {
    "id": 822,
