@@ -333,7 +333,7 @@ window.SHOP_DATA = {
    "brand": "No Name",
    "name": "Balmain Type Biker Jeans",
    "type": "джинсы",
-   "price": 4000,
+   "price": 4500,
    "size": "L",
    "cond": "Like New",
    "status": "in",
