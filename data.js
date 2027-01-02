@@ -314,7 +314,7 @@ window.SHOP_DATA = {
    "brand": "Diesel",
    "name": "Diesel Zip Long Sleeve 10s",
    "type": "лонгслив",
-   "price": 3500,
+   "price": 5000,
    "size": "L",
    "cond": "Good",
    "status": "in",
@@ -326,7 +326,8 @@ window.SHOP_DATA = {
     "img/984-3.jpg"
    ],
    "post": "https://t.me/burnarchive44/984",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "eur": 105
   },
   {
    "id": 980,
